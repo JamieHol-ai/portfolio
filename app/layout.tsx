@@ -1,32 +1,23 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Jamie's portfolio",
-  description: "An insight into my work and projects",
+  title: "Jamie Holroyde | Robotics and software engineering",
+  description:
+    "Localisation and mapping for Formula Student, robot planning and full-stack software projects.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
-      <ThemeProvider
-            attribute="class"
-            defaultTheme="dark"
-            enableSystem
-            disableTransitionOnChange
-          >
-            {children}
-          </ThemeProvider>
-      </body>
+    <html lang="en-GB">
+      <body className={inter.className}>{children}</body>
     </html>
   );
 }
