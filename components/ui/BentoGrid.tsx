@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useOutsideClick } from "@/hooks/use-outside-click";
 import { IoCopyOutline, IoLink } from "react-icons/io5";
 
-// Also install this npm i --save-dev @types/react-lottie
+import type { projects } from "@/data";
 import Lottie from "react-lottie";
 import { cn } from "@/lib/utils";
 import { BackgroundGradientAnimation } from "./GradientBg";
@@ -31,6 +31,8 @@ export const BentoGrid = ({
   );
 };
 
+type Project = (typeof projects)[number] & { live?: string; sourceCode?: string };
+
 export const BentoGridItem = ({
   className,
   card,
@@ -44,7 +46,7 @@ export const BentoGridItem = ({
   spareImg,
 }: {
   className?: string;
-  card: [object];
+  card: Project;
   id: number;
   title?: string | React.ReactNode;
   description?: string | React.ReactNode;
@@ -53,7 +55,7 @@ export const BentoGridItem = ({
   titleClassName?: string;
   spareImg?: string;
 }) => {
-  const [active, setActive] = useState(null);
+  const [active, setActive] = useState<Project | null>(null);
   const ref = useRef<HTMLDivElement>(null);
 
   const [copied, setCopied] = useState(false);
@@ -76,7 +78,7 @@ export const BentoGridItem = ({
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        setActive(false);
+        setActive(null);
       }
     }
 
@@ -87,7 +89,6 @@ export const BentoGridItem = ({
     }
 
     window.addEventListener("keydown", onKeyDown);
-    console.log("active", active, active?.live);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [active]);
 
@@ -167,7 +168,7 @@ export const BentoGridItem = ({
                   exit={{ opacity: 0 }}
                   className="text-neutral-600 text-xs md:text-sm lg:text-base flex flex-col items-start gap-4 dark:text-neutral-400 [scrollbar-width:none] [-ms-overflow-style:none] [-webkit-overflow-scrolling:touch]"
                 >
-                  {active.content()}
+                  {active.content?.()}
                   <div className="flex flex-row gap-4">
                     {active.sourceCode && (
                         <MagicButton

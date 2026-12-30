@@ -8,7 +8,7 @@ export const HoverEffect = ({
 }: {
   items: {
     title: string;
-    description: object;
+    description: () => React.ReactNode;
   }[];
   className?: string;
 }) => {
