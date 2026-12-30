@@ -16,7 +16,7 @@ export const projects = [
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-1/2",
     imgClassName: "w-full bottom-0 absolute",
     titleClassName: "justify-start bg-slate-950/50",
-    img: "/Projects/Library.svg",
+    img: "/project-images/Library.svg",
     spareImg: "",
     content: () => {
       return (
@@ -80,7 +80,7 @@ export const projects = [
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
     titleClassName: "bg-slate-950/50",
-    img: "/Projects/OSS.png", // Change to a 3D image of a racecar
+    img: "/project-images/OSS.png", // Change to a 3D image of a racecar
     spareImg: "",
     content: () => {
       return (
@@ -111,7 +111,7 @@ export const projects = [
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
     titleClassName: "justify-start",
-    img: "/Projects/PlanetaryOrbits.png",
+    img: "/project-images/PlanetaryOrbits.png",
     spareImg: "/grid.svg",
     link: "",
     content: () => {
@@ -143,7 +143,7 @@ export const projects = [
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
     titleClassName: "justify-center md:justify-start lg:justify-center",
-    img: "/Projects/flappyBird.svg",
+    img: "/project-images/flappyBird.svg",
     spareImg: "/grid.svg",
     sourceCode: "https://github.com/JamieHol-ai/Flappy-Bird",
     live: "https://jamiehol-ai.github.io/Flappy-Bird/",
