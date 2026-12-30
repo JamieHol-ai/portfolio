@@ -2,7 +2,7 @@ export const work = [
   {
     slug: "formula-student",
     name: "Formula Student localisation",
-    image: "/Projects/OSS.png",
+    image: "/project-images/OSS.png",
     alt: "Illustration of an open-wheel racing car",
     tags: ["C++", "ROS 2", "LiDAR"],
     summary:
@@ -45,7 +45,7 @@ export const work = [
   {
     slug: "studycat",
     name: "Studycat digital library",
-    image: "/Projects/Library.svg",
+    image: "/project-images/Library.svg",
     alt: "Studycat’s illustrated book selection screen",
     tags: ["React", "Astro", "Tailwind CSS"],
     summary: "A children’s library that has served over 50,000 unique users.",
@@ -64,7 +64,7 @@ export const work = [
     slug: "orbits",
     name: "Planetary orbit simulator",
     tags: ["Python"],
-    image: "/Projects/PlanetaryOrbits.png",
+    image: "/project-images/PlanetaryOrbits.png",
     alt: "Simulation of planetary orbits",
     summary:
       "Modelling the changing speed of a planet along an elliptical orbit.",
@@ -79,7 +79,7 @@ export const work = [
     slug: "flappy-bird",
     name: "AI Flappy Bird",
     tags: ["Python", "TensorFlow"],
-    image: "/Projects/flappyBird.svg",
+    image: "/project-images/flappyBird.svg",
     alt: "Flappy Bird training environment",
     summary: "Evolving a neural network to navigate obstacles.",
     sections: [
